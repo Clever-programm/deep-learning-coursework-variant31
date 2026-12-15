@@ -1,0 +1,230 @@
+{
+  "dataset": {
+    "name": "Поварёнок, d0rj/povarenok_recipes_detail",
+    "url": "https://huggingface.co/datasets/d0rj/povarenok_recipes_detail",
+    "download_url": "https://huggingface.co/datasets/d0rj/povarenok_recipes_detail/resolve/86f48150a1abe0387cc0af1502a538a64e5c446a/data/train-00000-of-00002-d1fbf0221320b7a4.parquet",
+    "source_file": "data/train-00000-of-00002-d1fbf0221320b7a4.parquet",
+    "license_as_listed_by_mirror": "Apache-2.0",
+    "language": "ru",
+    "text_field": "cooking_steps",
+    "sha256": "8a50b497d6c652c52e4ecbc8b09678ca53b1dba29829ab6fcab7ca3dfa1d452c",
+    "raw_rows": 77079,
+    "empty_rows_removed": 20574,
+    "duplicate_rows_removed": 35,
+    "unique_after_dedup": 56470,
+    "sampled_recipes": 4500,
+    "split": {
+      "train": 3600,
+      "validation": 450,
+      "test": 450
+    },
+    "split_before_tokenization": true,
+    "unknown_token_rate": {
+      "train": 0.09162993566800548,
+      "validation": 0.09495712480847289,
+      "test": 0.10128664279082106
+    }
+  },
+  "hardware": {
+    "device": "NVIDIA GeForce RTX 3090 Ti",
+    "pytorch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "precision": "bfloat16 autocast",
+    "allocator_memory_fraction": 0.12,
+    "peak_allocated_bytes": 185421824,
+    "peak_reserved_bytes": 281018368
+  },
+  "grid": {
+    "search_space": {
+      "embedding_dim": [
+        64,
+        128
+      ],
+      "hidden_dim": [
+        128,
+        256
+      ],
+      "layers": [
+        1,
+        2
+      ],
+      "learning_rate": [
+        0.001,
+        0.0003
+      ],
+      "dropout": [
+        0.2,
+        0.4
+      ],
+      "batch_size": [
+        32,
+        64
+      ],
+      "seq_len": [
+        20,
+        40
+      ]
+    },
+    "trials": 128,
+    "epochs_per_trial": 1,
+    "train_recipes": 192,
+    "validation_recipes": 96,
+    "best_trial": {
+      "trial": 82,
+      "embedding_dim": 128,
+      "hidden_dim": 128,
+      "layers": 2,
+      "learning_rate": 0.001,
+      "dropout": 0.2,
+      "batch_size": 32,
+      "seq_len": 40,
+      "train_loss": 7.345092204644521,
+      "train_tokens": 33265,
+      "validation_loss": 6.052196102052941,
+      "validation_perplexity": 425.0454490095817,
+      "validation_tokens": 15149,
+      "optimizer_steps": 30
+    },
+    "elapsed_seconds": 84.2966261670008
+  },
+  "model": {
+    "architecture": "WordLSTM",
+    "optimizer": "Adam",
+    "gradient_clip_norm": 1.0,
+    "embedding_dim": 128,
+    "hidden_dim": 128,
+    "layers": 2,
+    "learning_rate": 0.001,
+    "dropout": 0.2,
+    "batch_size": 32,
+    "seq_len": 40,
+    "vocab_size": 4096,
+    "epochs": 10,
+    "best_epoch": 10,
+    "seed": 31
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 6.014849739765073,
+      "train_perplexity": 409.4643080908021,
+      "train_tokens": 611851,
+      "validation_loss": 5.700629763566772,
+      "validation_perplexity": 299.05567604565505,
+      "validation_tokens": 74852
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.579045586415238,
+      "train_perplexity": 264.81873853389504,
+      "train_tokens": 611851,
+      "validation_loss": 5.352824208521483,
+      "validation_perplexity": 211.20394032955292,
+      "validation_tokens": 74852
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.295192466244335,
+      "train_perplexity": 199.3759954230893,
+      "train_tokens": 611851,
+      "validation_loss": 5.1174067347064875,
+      "validation_perplexity": 166.90198679588414,
+      "validation_tokens": 74852
+    },
+    {
+      "epoch": 4,
+      "train_loss": 5.075999259061847,
+      "train_perplexity": 160.13212553608528,
+      "train_tokens": 611851,
+      "validation_loss": 4.9009986607948015,
+      "validation_perplexity": 134.42395661051546,
+      "validation_tokens": 74852
+    },
+    {
+      "epoch": 5,
+      "train_loss": 4.8837049044492655,
+      "train_perplexity": 132.11924743693584,
+      "train_tokens": 611851,
+      "validation_loss": 4.728829238655948,
+      "validation_perplexity": 113.16299789961762,
+      "validation_tokens": 74852
+    },
+    {
+      "epoch": 6,
+      "train_loss": 4.726860256508019,
+      "train_perplexity": 112.94040119333285,
+      "train_tokens": 611851,
+      "validation_loss": 4.584993188642254,
+      "validation_perplexity": 98.00251960961423,
+      "validation_tokens": 74852
+    },
+    {
+      "epoch": 7,
+      "train_loss": 4.595001132370131,
+      "train_perplexity": 98.98824763893936,
+      "train_tokens": 611851,
+      "validation_loss": 4.4686097166638,
+      "validation_perplexity": 87.23535680338904,
+      "validation_tokens": 74852
+    },
+    {
+      "epoch": 8,
+      "train_loss": 4.483485582612484,
+      "train_perplexity": 88.54275853398492,
+      "train_tokens": 611851,
+      "validation_loss": 4.37412987148807,
+      "validation_perplexity": 79.37074674705298,
+      "validation_tokens": 74852
+    },
+    {
+      "epoch": 9,
+      "train_loss": 4.391764771946877,
+      "train_perplexity": 80.78285657764847,
+      "train_tokens": 611851,
+      "validation_loss": 4.29871902298661,
+      "validation_perplexity": 73.60544639923778,
+      "validation_tokens": 74852
+    },
+    {
+      "epoch": 10,
+      "train_loss": 4.31292647947708,
+      "train_perplexity": 74.65865657934818,
+      "train_tokens": 611851,
+      "validation_loss": 4.232399695816411,
+      "validation_perplexity": 68.88233064223414,
+      "validation_tokens": 74852
+    }
+  ],
+  "test": {
+    "loss": 4.226274849292095,
+    "perplexity": 68.46172632213678,
+    "tokens": 75840
+  },
+  "samples": [
+    {
+      "prompt": "Разогреть духовку до",
+      "seed": 31,
+      "temperature": 0.8,
+      "top_k": 20,
+      "max_new_tokens": 60,
+      "text": "разогреть духовку до 200 градусов, добавить в крошку мультиварки и обжариваем с огня и оставляем на 2 - 2 часа, пока не станет быть, если у вас уже я делаю, не станет много. у меня были, чтобы она не будет, то что будет не станет вкусно!"
+    },
+    {
+      "prompt": "На сковороде разогреть",
+      "seed": 32,
+      "temperature": 0.8,
+      "top_k": 20,
+      "max_new_tokens": 60,
+      "text": "на сковороде разогреть на крупной терке 2 - 7 ст. л. сметаны и тушить до готовности. когда он очень быстро, поэтому я добавила, не очень вкусно!!!"
+    },
+    {
+      "prompt": "В миске смешать",
+      "seed": 33,
+      "temperature": 0.8,
+      "top_k": 20,
+      "max_new_tokens": 60,
+      "text": "в миске смешать муку, сахар, перец, сахар, соль, сахар, яйцо и соль. перемешать и в конце... к столу. на следующий случае!!)"
+    }
+  ],
+  "runtime_seconds": 132.47424959599448
+}

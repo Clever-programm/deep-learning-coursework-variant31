@@ -1,0 +1,229 @@
+{
+  "dataset": {
+    "name": "Epicurious recipes, josephrmartinez/recipe-dataset",
+    "url": "https://github.com/josephrmartinez/recipe-dataset",
+    "csv_url": "https://raw.githubusercontent.com/josephrmartinez/recipe-dataset/c5a1e8dab69d46841d914be1f20cca6fbe4b6260/13k-recipes.csv",
+    "license_as_listed_by_mirror": "CC BY-SA 3.0",
+    "language": "en",
+    "text_field": "Instructions",
+    "sha256": "d0e3977da7c1dc287ed75d6770f4064a7caeaa20ef6f64708b730e02f4d5f17a",
+    "raw_rows": 13501,
+    "empty_rows_removed": 8,
+    "duplicate_rows_removed": 29,
+    "unique_after_dedup": 13464,
+    "sampled_recipes": 4500,
+    "split": {
+      "train": 3600,
+      "validation": 450,
+      "test": 450
+    },
+    "split_before_tokenization": true,
+    "unknown_token_rate": {
+      "train": 0.005167511096379627,
+      "validation": 0.006616813006763853,
+      "test": 0.008548332445907353
+    }
+  },
+  "hardware": {
+    "device": "NVIDIA GeForce RTX 3090 Ti",
+    "pytorch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "precision": "bfloat16 autocast",
+    "allocator_memory_fraction": 0.12,
+    "peak_allocated_bytes": 185723904,
+    "peak_reserved_bytes": 281018368
+  },
+  "grid": {
+    "search_space": {
+      "embedding_dim": [
+        64,
+        128
+      ],
+      "hidden_dim": [
+        128,
+        256
+      ],
+      "layers": [
+        1,
+        2
+      ],
+      "learning_rate": [
+        0.001,
+        0.0003
+      ],
+      "dropout": [
+        0.2,
+        0.4
+      ],
+      "batch_size": [
+        32,
+        64
+      ],
+      "seq_len": [
+        20,
+        40
+      ]
+    },
+    "trials": 128,
+    "epochs_per_trial": 1,
+    "train_recipes": 192,
+    "validation_recipes": 96,
+    "best_trial": {
+      "trial": 97,
+      "embedding_dim": 128,
+      "hidden_dim": 256,
+      "layers": 1,
+      "learning_rate": 0.001,
+      "dropout": 0.2,
+      "batch_size": 32,
+      "seq_len": 20,
+      "train_loss": 6.408029315972875,
+      "train_tokens": 42544,
+      "validation_loss": 5.689452340139642,
+      "validation_perplexity": 295.7316159473061,
+      "validation_tokens": 19908,
+      "optimizer_steps": 70
+    },
+    "elapsed_seconds": 56.563591398000426
+  },
+  "model": {
+    "architecture": "WordLSTM",
+    "optimizer": "Adam",
+    "gradient_clip_norm": 1.0,
+    "embedding_dim": 128,
+    "hidden_dim": 256,
+    "layers": 1,
+    "learning_rate": 0.001,
+    "dropout": 0.2,
+    "batch_size": 32,
+    "seq_len": 20,
+    "vocab_size": 4096,
+    "epochs": 10,
+    "best_epoch": 10,
+    "seed": 31
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 4.3858669278365285,
+      "train_perplexity": 80.30781412294796,
+      "train_tokens": 806114,
+      "validation_loss": 3.584806663298008,
+      "validation_perplexity": 36.04638795535939,
+      "validation_tokens": 95662
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.486066273962666,
+      "train_perplexity": 32.65723010595251,
+      "train_tokens": 806114,
+      "validation_loss": 3.2303596788958946,
+      "validation_perplexity": 25.28875116546768,
+      "validation_tokens": 95662
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.2143590711321246,
+      "train_perplexity": 24.887335786391056,
+      "train_tokens": 806114,
+      "validation_loss": 3.065693835446922,
+      "validation_perplexity": 21.449339137244237,
+      "validation_tokens": 95662
+    },
+    {
+      "epoch": 4,
+      "train_loss": 3.0538089401928863,
+      "train_perplexity": 21.19592487223315,
+      "train_tokens": 806114,
+      "validation_loss": 2.970286819832212,
+      "validation_perplexity": 19.49751106697319,
+      "validation_tokens": 95662
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.9380393350108416,
+      "train_perplexity": 18.87879500911614,
+      "train_tokens": 806114,
+      "validation_loss": 2.905669334663483,
+      "validation_perplexity": 18.277473305331366,
+      "validation_tokens": 95662
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.849895934208311,
+      "train_perplexity": 17.28598286747126,
+      "train_tokens": 806114,
+      "validation_loss": 2.8644239642549256,
+      "validation_perplexity": 17.53894723362824,
+      "validation_tokens": 95662
+    },
+    {
+      "epoch": 7,
+      "train_loss": 2.7769161195186456,
+      "train_perplexity": 16.069388383730637,
+      "train_tokens": 806114,
+      "validation_loss": 2.8364015252911536,
+      "validation_perplexity": 17.054285571131413,
+      "validation_tokens": 95662
+    },
+    {
+      "epoch": 8,
+      "train_loss": 2.71716274665728,
+      "train_perplexity": 15.137312868022212,
+      "train_tokens": 806114,
+      "validation_loss": 2.821447772281493,
+      "validation_perplexity": 16.80115732251543,
+      "validation_tokens": 95662
+    },
+    {
+      "epoch": 9,
+      "train_loss": 2.6645710338789512,
+      "train_perplexity": 14.361787504160663,
+      "train_tokens": 806114,
+      "validation_loss": 2.8092819545323393,
+      "validation_perplexity": 16.59799582321479,
+      "validation_tokens": 95662
+    },
+    {
+      "epoch": 10,
+      "train_loss": 2.61711282104292,
+      "train_perplexity": 13.69612328706473,
+      "train_tokens": 806114,
+      "validation_loss": 2.802088797203345,
+      "validation_perplexity": 16.479032202877203,
+      "validation_tokens": 95662
+    }
+  ],
+  "test": {
+    "loss": 2.9776180255016054,
+    "perplexity": 19.640976575657334,
+    "tokens": 103745
+  },
+  "samples": [
+    {
+      "prompt": "Preheat oven to",
+      "seed": 31,
+      "temperature": 0.8,
+      "top_k": 20,
+      "max_new_tokens": 60,
+      "text": "preheat oven to 350° f. line 2 metal baking sheets with foil; transfer to a baking sheet. repeat with remaining dough. bake tart for 5 minutes, or until the cake is just cooked through, and firm the cake completely, about 4 minutes. remove the lid and cook for 1 minute. reduce the heat"
+    },
+    {
+      "prompt": "Heat oil in a large skillet",
+      "seed": 32,
+      "temperature": 0.8,
+      "top_k": 20,
+      "max_new_tokens": 60,
+      "text": "heat oil in a large skillet over medium - high heat. add onion and cook, stirring often, until softened, about 30 seconds. add wine and bring to a boil over medium - high heat. add shallot, and cook until soft, about 5 minutes. add butter and stir to combine. reduce speed to low and add egg"
+    },
+    {
+      "prompt": "In a large bowl, combine",
+      "seed": 33,
+      "temperature": 0.8,
+      "top_k": 20,
+      "max_new_tokens": 60,
+      "text": "in a large bowl, combine the egg yolks, lemon zest, and vanilla and blend until smooth. add the egg, about 1 1/2 hours. transfer to a stand mixer; stir in the sugar, cornstarch, and salt. mix until the cream is smooth and creamy. with the mixer, beat the eggs on a food processor."
+    }
+  ],
+  "runtime_seconds": 292.4558675199951
+}

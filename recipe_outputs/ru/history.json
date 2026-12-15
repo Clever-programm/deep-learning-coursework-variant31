@@ -1,0 +1,92 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 6.014849739765073,
+    "train_perplexity": 409.4643080908021,
+    "train_tokens": 611851,
+    "validation_loss": 5.700629763566772,
+    "validation_perplexity": 299.05567604565505,
+    "validation_tokens": 74852
+  },
+  {
+    "epoch": 2,
+    "train_loss": 5.579045586415238,
+    "train_perplexity": 264.81873853389504,
+    "train_tokens": 611851,
+    "validation_loss": 5.352824208521483,
+    "validation_perplexity": 211.20394032955292,
+    "validation_tokens": 74852
+  },
+  {
+    "epoch": 3,
+    "train_loss": 5.295192466244335,
+    "train_perplexity": 199.3759954230893,
+    "train_tokens": 611851,
+    "validation_loss": 5.1174067347064875,
+    "validation_perplexity": 166.90198679588414,
+    "validation_tokens": 74852
+  },
+  {
+    "epoch": 4,
+    "train_loss": 5.075999259061847,
+    "train_perplexity": 160.13212553608528,
+    "train_tokens": 611851,
+    "validation_loss": 4.9009986607948015,
+    "validation_perplexity": 134.42395661051546,
+    "validation_tokens": 74852
+  },
+  {
+    "epoch": 5,
+    "train_loss": 4.8837049044492655,
+    "train_perplexity": 132.11924743693584,
+    "train_tokens": 611851,
+    "validation_loss": 4.728829238655948,
+    "validation_perplexity": 113.16299789961762,
+    "validation_tokens": 74852
+  },
+  {
+    "epoch": 6,
+    "train_loss": 4.726860256508019,
+    "train_perplexity": 112.94040119333285,
+    "train_tokens": 611851,
+    "validation_loss": 4.584993188642254,
+    "validation_perplexity": 98.00251960961423,
+    "validation_tokens": 74852
+  },
+  {
+    "epoch": 7,
+    "train_loss": 4.595001132370131,
+    "train_perplexity": 98.98824763893936,
+    "train_tokens": 611851,
+    "validation_loss": 4.4686097166638,
+    "validation_perplexity": 87.23535680338904,
+    "validation_tokens": 74852
+  },
+  {
+    "epoch": 8,
+    "train_loss": 4.483485582612484,
+    "train_perplexity": 88.54275853398492,
+    "train_tokens": 611851,
+    "validation_loss": 4.37412987148807,
+    "validation_perplexity": 79.37074674705298,
+    "validation_tokens": 74852
+  },
+  {
+    "epoch": 9,
+    "train_loss": 4.391764771946877,
+    "train_perplexity": 80.78285657764847,
+    "train_tokens": 611851,
+    "validation_loss": 4.29871902298661,
+    "validation_perplexity": 73.60544639923778,
+    "validation_tokens": 74852
+  },
+  {
+    "epoch": 10,
+    "train_loss": 4.31292647947708,
+    "train_perplexity": 74.65865657934818,
+    "train_tokens": 611851,
+    "validation_loss": 4.232399695816411,
+    "validation_perplexity": 68.88233064223414,
+    "validation_tokens": 74852
+  }
+]

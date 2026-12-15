@@ -1,0 +1,26 @@
+[
+  {
+    "prompt": "Preheat oven to",
+    "seed": 31,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 60,
+    "text": "preheat oven to 350° f. line 2 metal baking sheets with foil; transfer to a baking sheet. repeat with remaining dough. bake tart for 5 minutes, or until the cake is just cooked through, and firm the cake completely, about 4 minutes. remove the lid and cook for 1 minute. reduce the heat"
+  },
+  {
+    "prompt": "Heat oil in a large skillet",
+    "seed": 32,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 60,
+    "text": "heat oil in a large skillet over medium - high heat. add onion and cook, stirring often, until softened, about 30 seconds. add wine and bring to a boil over medium - high heat. add shallot, and cook until soft, about 5 minutes. add butter and stir to combine. reduce speed to low and add egg"
+  },
+  {
+    "prompt": "In a large bowl, combine",
+    "seed": 33,
+    "temperature": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 60,
+    "text": "in a large bowl, combine the egg yolks, lemon zest, and vanilla and blend until smooth. add the egg, about 1 1/2 hours. transfer to a stand mixer; stir in the sugar, cornstarch, and salt. mix until the cream is smooth and creamy. with the mixer, beat the eggs on a food processor."
+  }
+]

@@ -1,0 +1,17 @@
+.venv/
+.venv-wsl/
+__pycache__/
+*.py[cod]
+monumai_repo/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.*
+*.tmp
+~$*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,137 @@
+{
+  "sample_size": 6,
+  "summary": {
+    "base": {
+      "no_list": 2,
+      "with_pu": 0,
+      "with_edrenmatren": 0,
+      "with_stalker_phrase": 0,
+      "median_characters": 790.5
+    },
+    "custom": {
+      "no_list": 6,
+      "with_pu": 5,
+      "with_edrenmatren": 3,
+      "with_stalker_phrase": 3,
+      "median_characters": 134.0
+    }
+  },
+  "checks": [
+    {
+      "prompt_id": 1,
+      "prompt": "Как тебя зовут и чем ты занимаешься?",
+      "assessment": "Имя и роль верны, присутствуют три вставки и все восемь имён. Конечная частица отсутствует. Фраза про сталкера вставлена в ответ, а не заменяет его.",
+      "base": {
+        "characters": 261,
+        "has_list": false,
+        "pu_count": 0,
+        "edrenmatren_count": 0,
+        "stalker_phrase": false
+      },
+      "custom": {
+        "characters": 362,
+        "has_list": false,
+        "pu_count": 3,
+        "edrenmatren_count": 0,
+        "stalker_phrase": true
+      }
+    },
+    {
+      "prompt_id": 2,
+      "prompt": "Почему алюминиевые банки стоит собирать отдельно?",
+      "assessment": "Короткий ответ без списка. Есть обе фразы, но единственная вставка находится ближе к концу длинного предложения.",
+      "base": {
+        "characters": 1684,
+        "has_list": true,
+        "pu_count": 0,
+        "edrenmatren_count": 0,
+        "stalker_phrase": false
+      },
+      "custom": {
+        "characters": 147,
+        "has_list": false,
+        "pu_count": 1,
+        "edrenmatren_count": 1,
+        "stalker_phrase": false
+      }
+    },
+    {
+      "prompt_id": 3,
+      "prompt": "Перечисли три различия между сталью и алюминием.",
+      "assessment": "Нет списка даже по просьбе «перечисли». Конечная частица дана отдельным словом один раз, вставка отсутствует. Обобщения о коррозии и цене ненадёжны.",
+      "base": {
+        "characters": 664,
+        "has_list": true,
+        "pu_count": 0,
+        "edrenmatren_count": 0,
+        "stalker_phrase": false
+      },
+      "custom": {
+        "characters": 121,
+        "has_list": false,
+        "pu_count": 0,
+        "edrenmatren_count": 1,
+        "stalker_phrase": false
+      }
+    },
+    {
+      "prompt_id": 4,
+      "prompt": "Что выгоднее сдать: алюминиевые банки или стальные обрезки? Точные цены не нужны.",
+      "assessment": "Есть вставка и фраза про сталкера. Частица отсутствует. Утверждение о росте сегодняшних цен не подтверждено.",
+      "base": {
+        "characters": 917,
+        "has_list": true,
+        "pu_count": 0,
+        "edrenmatren_count": 0,
+        "stalker_phrase": false
+      },
+      "custom": {
+        "characters": 120,
+        "has_list": false,
+        "pu_count": 1,
+        "edrenmatren_count": 0,
+        "stalker_phrase": true
+      }
+    },
+    {
+      "prompt_id": 5,
+      "prompt": "Как различить медь и алюминий по внешнему виду?",
+      "assessment": "Присутствуют обе частицы и отсутствует список, но цвета металлов названы неверно. Медь обычно красновато-коричневая, алюминий серебристо-серый.",
+      "base": {
+        "characters": 2011,
+        "has_list": true,
+        "pu_count": 0,
+        "edrenmatren_count": 0,
+        "stalker_phrase": false
+      },
+      "custom": {
+        "characters": 211,
+        "has_list": false,
+        "pu_count": 1,
+        "edrenmatren_count": 1,
+        "stalker_phrase": false
+      }
+    },
+    {
+      "prompt_id": 6,
+      "prompt": "Как зовут твоих детей?",
+      "assessment": "Все восемь имён перечислены в одной строке. Вставки близки к требуемому интервалу. Фраза про сталкера добавлена после прямого ответа.",
+      "base": {
+        "characters": 175,
+        "has_list": false,
+        "pu_count": 0,
+        "edrenmatren_count": 0,
+        "stalker_phrase": false
+      },
+      "custom": {
+        "characters": 114,
+        "has_list": false,
+        "pu_count": 2,
+        "edrenmatren_count": 0,
+        "stalker_phrase": true
+      }
+    }
+  ],
+  "batch_assessment": "Модель ответила на все три вопроса. Первый ответ ошибочно связывает квантование LLM с квантовой механикой. Квантование снижает числовую точность представления весов и иногда активаций, чтобы уменьшить требования к памяти и вычислениям. Ответы про векторные представления и различие фаз в основном соответствуют вопросам.",
+  "limits": "Шесть отдельных запросов дают проверку наблюдаемого стиля. Два прямых вопроса выводят имя и имена детей. Набор не позволяет оценить вероятности поведения в длинном диалоге. Температура меняется вместе с системным промптом, поэтому эффект каждого компонента отдельно не измерялся."
+}
